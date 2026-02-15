@@ -1,0 +1,13 @@
+# Dependencias del Proyecto
+
+# Framework de pruebas unitarias
+pytest>=7.4.0
+
+# Plugin de cobertura de código para pytest
+pytest-cov>=4.1.0
+
+# Para reportes más bonitos en la terminal
+pytest-html>=3.2.0
+
+# Para ejecutar pruebas en paralelo (opcional)
+pytest-xdist>=3.3.0
